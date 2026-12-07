@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy this file and RevitApiSamples.dll to %APPDATA%\Autodesk\Revit\Addins\2026\ and fix the Assembly path. -->
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Name>Sheets from views</Name>
+    <Assembly>RevitApiSamples.dll</Assembly>
+    <FullClassName>RevitApiSamples.SheetsFromViews</FullClassName>
+    <ClientId>6f1c2a10-3b4e-4b8a-9a51-0d7c1e2f3a01</ClientId>
+    <VendorId>TDARJUN</VendorId>
+  </AddIn>
+  <AddIn Type="Command">
+    <Name>Dimension grids</Name>
+    <Assembly>RevitApiSamples.dll</Assembly>
+    <FullClassName>RevitApiSamples.DimensionGrids</FullClassName>
+    <ClientId>6f1c2a10-3b4e-4b8a-9a51-0d7c1e2f3a02</ClientId>
+    <VendorId>TDARJUN</VendorId>
+  </AddIn>
+  <AddIn Type="Command">
+    <Name>Parameters from CSV</Name>
+    <Assembly>RevitApiSamples.dll</Assembly>
+    <FullClassName>RevitApiSamples.ParametersFromCsv</FullClassName>
+    <ClientId>6f1c2a10-3b4e-4b8a-9a51-0d7c1e2f3a03</ClientId>
+    <VendorId>TDARJUN</VendorId>
+  </AddIn>
+</RevitAddIns>
